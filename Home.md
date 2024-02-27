@@ -28,6 +28,9 @@ The main classes of this program are "Menu", "AddressBookApplication", "AddressE
 
 # UML Design
 
+![Menu](https://github.com/ngoremi/Ngo_AddressBook/assets/144382760/8fb25136-dbc0-41d6-9612-1c996519c0a3)
+
+
 # Working Screenshots
 
 ## Work Instance 1: 
