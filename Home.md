@@ -17,10 +17,10 @@ The main classes of this program are "Menu", "AddressBookApplication", "AddressE
 > * This class relies on the AddressEntry, AddressBook, and Menu classes. It implements the ArrayList structure from AddressBook and uses AddressEntry objects. This class also includes the code for the functionality of the actual Menu and implementing its various actions. 
 
 * AddressEntry
-> * 
+> * Majority of this class is to organize entries for input into the address book. It focuses on set/get methods to input and obtain information. This class also includes a function to format the output of entries for display. The overall time complexity of this class is O(1).
 
 * AddressBook
-> * This class implements the majority of the menu actions. It uses a List (ArrayList) data structure to store AddressEntry objects. In the function for adding entries, it uses Collection.sort to sort the list along the way. The function for removing entries uses the remove method and has a time complexity of O(n) where n is the number of entries. The function for loading an address book from a file has the time complexity of O(m) where m is the number of lines that the function must parse through. 
+> * This class implements the majority of the menu actions. It uses a List (ArrayList) data structure to store AddressEntry objects. In the function for adding entries, it uses Collection.sort to sort the list along the way. The function for removing entries uses the remove method and has a time complexity of O(n) where n is the number of entries. The function for loading an address book from a file has the time complexity of O(m) where m is the number of lines that the function must parse through. The overall time complexity of this class is O(n) where n is dependent on the number of entries. 
 
 # JavaDoc URL
 
