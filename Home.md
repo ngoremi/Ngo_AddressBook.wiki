@@ -50,6 +50,9 @@ The main classes of this program are "Menu", "AddressBookApplication", "AddressE
 
 ## Work Instance 4: 
 
+![image](https://github.com/ngoremi/Ngo_AddressBook/assets/144382760/cd5132a7-6cff-4bf2-9a45-aa49b0cddc1e)
+
+
 # Commit History
 
 # Demonstration
