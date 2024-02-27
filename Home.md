@@ -30,9 +30,9 @@ The main classes of this program are "Menu", "AddressBookApplication", "AddressE
 
 ## Work Instance 1: 
 
-![image](https://github.com/ngoremi/Ngo_AddressBook/assets/144382760/61162cc6-65b2-41cd-976b-c736ec9e25df)
-![image](https://github.com/ngoremi/Ngo_AddressBook/assets/144382760/ac995013-a1b1-4237-95a4-cc6f5dd744b0)
-![image](https://github.com/ngoremi/Ngo_AddressBook/assets/144382760/e3a75677-61fe-44d6-9dfa-eff70b668309)
+![image](https://github.com/ngoremi/Ngo_AddressBook/assets/144382760/5d1cfe83-fc4d-4eb9-b465-e34c49670292)
+
+![image](https://github.com/ngoremi/Ngo_AddressBook/assets/144382760/64ad74ed-d6e8-4ce4-b80f-465623b7ebc5)
 
 
 ## Work Instance 2: 
