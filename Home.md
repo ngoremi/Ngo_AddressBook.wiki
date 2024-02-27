@@ -9,9 +9,18 @@ This program is fully functional. All menu actions are working. All user input i
 ## List of System
 
 The main classes of this program are "Menu", "AddressBookApplication", "AddressEntry", and "AddressBook". 
+
 * Menu
 > * This menu class is simple. It focuses on displaying and collecting user input. User input is collected through the provided "Scanner" class and then validated and converted to a String. The class has a constant time complexity due to the loops to validate input. 
 
+* AddressBookApplication
+> * This class relies on the AddressEntry, AddressBook, and Menu classes. It implements the ArrayList structure from AddressBook and uses AddressEntry objects. This class also includes the code for the functionality of the actual Menu and implementing its various actions. 
+
+* AddressEntry
+> * 
+
+* AddressBook
+> * This class implements the majority of the menu actions. It uses a List (ArrayList) data structure to store AddressEntry objects. In the function for adding entries, it uses Collection.sort to sort the list along the way. The function for removing entries uses the remove method and has a time complexity of O(n) where n is the number of entries. The function for loading an address book from a file has the time complexity of O(m) where m is the number of lines that the function must parse through. 
 
 # JavaDoc URL
 
