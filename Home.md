@@ -14,7 +14,7 @@ The main classes of this program are "Menu", "AddressBookApplication", "AddressE
 > * This menu class is simple. It focuses on displaying and collecting user input. User input is collected through the provided "Scanner" class and then validated and converted to a String. The class has a constant time complexity due to the loops to validate input. 
 
 * AddressBookApplication
-> * This class relies on the AddressEntry, AddressBook, and Menu classes. It implements the ArrayList structure from AddressBook and uses AddressEntry objects. This class also includes the code for the functionality of the actual Menu and implementing its various actions. 
+> * This class relies on the AddressEntry, AddressBook, and Menu classes. It implements the ArrayList structure from AddressBook and uses AddressEntry objects. This class also includes the code for the functionality of the actual Menu and implementing its various actions. The time complexity depends on the number of entries and the action requested to perform. 
 
 * AddressEntry
 > * Majority of this class is to organize entries for input into the address book. It focuses on set/get methods to input and obtain information. This class also includes a function to format the output of entries for display. The overall time complexity of this class is O(1).
